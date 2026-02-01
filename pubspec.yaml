@@ -1,0 +1,51 @@
+name: uber_delivery_app
+description: A modern, WordPress-like Uber Delivery app built with Flutter.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.1.0
+  intl: ^0.19.0
+  get: ^4.6.5
+  cached_network_image: ^3.3.0
+  smooth_page_indicator: ^1.1.0
+  flutter_svg: ^2.0.7
+  uuid: ^4.0.0
+  permission_handler: ^12.0.1
+  geolocator: ^9.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/fonts/
+
+  # Fonts removed temporarily to avoid missing-file errors during initial runs.
+  # Add your font files back here when available, for example:
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700
+  #       - asset: assets/fonts/Poppins-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Poppins-Medium.ttf
+  #         weight: 500
